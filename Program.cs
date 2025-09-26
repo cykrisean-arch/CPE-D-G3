@@ -12,6 +12,7 @@ namespace Group__3_CPE_D
         {
             Console.WriteLine("Hello, I'm Cykris Adriean N. Saniel");
             Console.WriteLine("Hello, I'm Allyssandra Arajani");
+            Console.WriteLine("Hello, I'm Gabriel Plaza");
             Console.ReadLine();
         }
     }
