@@ -10,6 +10,8 @@ namespace Group__3_CPE_D
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Hello, I'm Cykris Adriean N. Saniel");
+            Console.ReadLine();
         }
     }
 }
