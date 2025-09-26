@@ -10,6 +10,8 @@ namespace Group__3_CPE_D
     {
         static void Main(string[] args)
         {
+            Console.WriteLine("Hello, World! this is group 3!"); ;
+            Console.ReadLine();
         }
     }
 }
